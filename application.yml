@@ -12,6 +12,7 @@ db:
  port: 1200
 
 
+test1.greet: Hello from prop file inside config server-but file name is plain application either properties or yml
 
 management.endpoints.web.exposure.include: "*"
 management.endpoint.configprops.show-values: ALWAYS
