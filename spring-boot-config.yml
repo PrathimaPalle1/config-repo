@@ -1,5 +1,5 @@
 spring.application.name: spring-boot-config
-my.greeting: Hello2 from config server
+my.greeting: Hello2 from config server-updated
 app:
   name:My app
   description:Welcome to ${app.name}
