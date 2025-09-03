@@ -1,0 +1,4 @@
+spring:
+  profiles: dev
+  jackson:
+    default-property-inclusion: non_null

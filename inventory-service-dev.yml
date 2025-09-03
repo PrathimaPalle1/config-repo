@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: inventory-service
+  inventory:
+    products:
+      - sku: A1
+        name: Alpha Widget
+        price: 19.99
+        stock: 50
+      - sku: B2
+        name: Beta Gadget
+        price: 49.99
+        stock: 20

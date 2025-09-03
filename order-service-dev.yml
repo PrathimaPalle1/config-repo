@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: order-service
+  order:
+    create:
+      timeoutMs: 2500
+  inventory:
+    base-url: 'http://localhost:8082'
+  payment:
+    base-url: 'http://localhost:8083'

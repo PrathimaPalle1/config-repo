@@ -1,0 +1,6 @@
+spring:
+  application: null
+  name: payment-service
+  payment:
+    mode: MOCK
+  failNext: false
